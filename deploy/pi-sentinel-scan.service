@@ -1,0 +1,13 @@
+[Unit]
+Description=Pi Sentinel port scan detector
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 -u /home/aboudoulawani/pi-sentinel/detectors/port_scan_detector.py
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

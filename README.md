@@ -31,3 +31,12 @@ sudo python3 detectors/port_scan_detector.py
 
 ## Ethics
 Pi Sentinel only monitors my own lab network.
+
+## Run as a service (24/7)
+The detector runs in the background with systemd and starts on boot:
+```bash
+sudo cp deploy/pi-sentinel-scan.service /etc/systemd/system/
+sudo systemctl daemon-reload
+sudo systemctl enable --now pi-sentinel-scan
+journalctl -u pi-sentinel-scan -f
+```

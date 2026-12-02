@@ -23,7 +23,7 @@ sudo python3 detectors/port_scan_detector.py
 - [x] Hardening (SSH keys, firewall)
 - [x] SSH honeypot (Cowrie)
 - [x] Port scan detection
-- [ ] New-device detection (ARP)
+- [x] New-device detection (ARP)
 - [ ] Event database with severity levels
 - [ ] AI-written incident reports
 - [ ] Telegram alerts
